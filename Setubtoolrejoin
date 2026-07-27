@@ -12,4 +12,4 @@ yes | pkg i python-pip
 pip install requests rich prettytable pytz pycryptodome
 export CFLAGS="-Wno-error=implicit-function-declaration"
 pkg install python-psutil -y
-curl -Ls "https://raw.githubusercontent.com/zam2109/ToolrejoinLiquidx/refs/heads/main/toolliquix.py" -o /sdcard/Download/toolliquidx.py
+curl -Ls "https://autoinstallpremium.zam2109shop.vn/liquidx/obf-qtrungtool.py" -o /sdcard/Download/toolliquidx.py
